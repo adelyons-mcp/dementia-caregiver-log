@@ -1,0 +1,13 @@
+{
+  "name": "dementia-caregiver-log",
+  "version": "1.0.0",
+  "description": "Ask about the week, patterns by time of day, and a summary of the care log to bring to an appointment. Your own Dementia Caregiver Log data, read-only; connect with a one-time code from the Dementia Caregiver Log app. By Adelyons.",
+  "mcpServers": {
+    "anchorly": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/anchorly/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
