@@ -16,7 +16,7 @@ gemini extensions install https://github.com/adelyons-mcp/dementia-caregiver-log
 1. In the Dementia Caregiver Log app, open **Settings → Connect an AI assistant** and tap Connect. You get an 8-character
    code that works once, for ten minutes.
 2. In Gemini CLI, run `/mcp auth anchorly`. Your browser opens the authorize page; type the code.
-3. Ask in plain words. Tools: `period_summary`, `moments_by_time_of_day`, `last_time`, `search_log`, `visit_summary`.
+3. Ask in plain words. Tools: `period_summary`, `moments_by_time_of_day`, `last_time`, `search_log`, `visit_summary`, `log_moment`.
 
 Disconnect any time from the same screen in the app. Some apps include this with their paid plan
 or Pro; the app's Connect screen says so.
